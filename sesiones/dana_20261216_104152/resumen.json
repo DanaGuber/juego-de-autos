@@ -1,0 +1,24 @@
+{
+  "paciente": "dana",
+  "inicio": "2026-12-16T10:41:52",
+  "motivo_fin": "interrumpida",
+  "tiempo_jugado_s": 39.8,
+  "esquivados": 8,
+  "choques": 0,
+  "config": {
+    "velocidad": 4,
+    "separacion_s": 3.5,
+    "duracion_s": 180,
+    "sensibilidad": 0.4,
+    "modo_control": "torso",
+    "modo_control_nombre": "Inclinación de torso"
+  },
+  "calibracion": {
+    "modo": "torso",
+    "neutro": 0.62,
+    "rango_izq": 24.6,
+    "signo_izq": 1,
+    "rango_der": 24.36,
+    "signo_der": -1
+  }
+}
